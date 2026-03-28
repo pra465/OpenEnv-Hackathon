@@ -1,0 +1,24 @@
+name: my-environment
+version: "0.1.0"
+description: "An RL environment for training AI agents"
+author: "Your Team Name"
+tags:
+  - openenv
+  - rl-environment
+
+environment:
+  port: 7860
+  health_check: /health
+
+tasks:
+  - name: easy_task
+    description: "Easy version of the task"
+    difficulty: easy
+
+  - name: medium_task
+    description: "Medium version of the task"
+    difficulty: medium
+
+  - name: hard_task
+    description: "Hard version of the task"
+    difficulty: hard
